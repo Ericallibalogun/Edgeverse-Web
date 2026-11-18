@@ -20,7 +20,7 @@ export const site = {
     instagram: "https://www.instagram.com/edgevervebs_ltd/",
   },
   stats: [
-    { value: 15, suffix: "+", label: "Clients served" },
+    { value: 20, suffix: "+", label: "Clients served" },
     { value: 75, suffix: "+", label: "IT projects delivered" },
     { value: 45, suffix: "+", label: "Certified experts" },
     { value: 8, suffix: "+", label: "Years of excellence" },

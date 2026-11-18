@@ -60,7 +60,7 @@ export default function Home() {
         <div className="container">
           <div className="clients-head">
             <Split className="h2" id="clients-h">Trusted where downtime isn&apos;t an option.</Split>
-            <p className="lead reveal" style={d(80)}>Banks, development institutions, universities and operators rely on our team to keep critical systems running.</p>
+            <p className="lead reveal" style={d(80)}>Banks, telecoms and data centre operators, development institutions and universities rely on our team to keep critical systems running.</p>
           </div>
           <div className="clients-board">
             {clientGroups.map((g) => (
@@ -72,7 +72,7 @@ export default function Home() {
                       <Image src={l.src} alt={l.name} width={l.w} height={l.h} sizes="180px" style={{ ["--lw" as string]: `${l.lw}px` }} />
                     </li>
                   ))}
-                  {g.key === "finance" && (
+                  {g.key === "industry" && (
                     <li className="clients-next">
                       <Link href="/consultation"><span>Your team next</span> <Arrow /></Link>
                     </li>

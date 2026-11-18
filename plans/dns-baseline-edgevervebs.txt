@@ -1,0 +1,24 @@
+# DNS snapshot of edgevervebs.org taken 2026-11-12T17:29Z before moving DNS to EBSL's own Cloudflare account.
+# After the move, every record below (except NS) must still exist with the same value.
+edgevervebs.org NS => samara.ns.cloudflare.com. vern.ns.cloudflare.com. 
+edgevervebs.org A => 172.67.218.141 104.21.94.29 
+edgevervebs.org AAAA => 2606:4700:3030::6815:5e1d 2606:4700:3032::ac43:da8d 
+edgevervebs.org MX => 10 mail.edgevervebs.org. 
+edgevervebs.org TXT => "v=spf1 ip4:38.242.232.17 include:zeptomail.net ~all" 
+edgevervebs.org CAA => (none)
+www.edgevervebs.org A => 172.67.218.141 104.21.94.29 
+www.edgevervebs.org CNAME => (none)
+mail.edgevervebs.org A => 38.242.232.17 
+webmail.edgevervebs.org A => 38.242.232.17 
+default._domainkey.edgevervebs.org TXT => "v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy68+jSz0o2SgaPU6kiG5nQIU1C4t0XyTuIbp1eV52w+h5qPh4LZ1RQdEZ3le/LlO8hO1juq85Ob2MiGcuehaG+JhfytzuU5cNEyXi2Y3TjVd29OY1kHRXBVZFIn2+JWj0xefvaGKoKrJh/hiDcb4Mp8CDS0bcGEVNbAd/0rtqterMIDuTu5GDun" "6EMoIolGP1hMrn7BpJnkSXY6hoAtgnjmyHzr9uswq760cSDnXXqG68NMxCzABCTWPx4my24fN8TetfA6TGXK3ZOOp5qlTyXVtnkrUw55IXc+6iZobydMJwbdcFtQ0ZHnAgvV4/xx2/sOpSfYeim3VqPfHHKAi/wIDAQAB" 
+_dmarc.edgevervebs.org TXT => "v=DMARC1; p=none; sp=none; rua=mailto:dmarc@edgevervebs.org; ruf=mailto:dmarc@edgevervebs.org" 
+autodiscover.edgevervebs.org A => (none)
+autodiscover.edgevervebs.org CNAME => (none)
+autoconfig.edgevervebs.org A => (none)
+ftp.edgevervebs.org A => (none)
+cpanel.edgevervebs.org A => (none)
+webdisk.edgevervebs.org A => (none)
+_autodiscover._tcp.edgevervebs.org SRV => (none)
+smtp.edgevervebs.org A => (none)
+imap.edgevervebs.org A => (none)
+pop.edgevervebs.org A => (none)

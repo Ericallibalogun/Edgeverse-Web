@@ -10,6 +10,12 @@ export const clientGroups = [
     { src: "/img/clients/nolt.webp", name: "NOLT Finance", w: 703, h: 126, lw: 165 },
     { src: "/img/clients/ghtrust.webp", name: "GH Trust", w: 356, h: 297, lw: 66 },
     { src: "/img/clients/zest.webp", name: "Zest", w: 900, h: 294, lw: 136 },
+    { src: "/img/clients/redtech.webp", name: "Redtech", w: 900, h: 182, lw: 165 },
+  ] },
+  { key: "telecoms", label: "Telecoms & data centres", logos: [
+    { src: "/img/clients/wiocc.webp", name: "WIOCC", w: 900, h: 214, lw: 159 },
+    { src: "/img/clients/oadc.webp", name: "Open Access Data Centres", w: 548, h: 193, lw: 131 },
+    { src: "/img/clients/adc.webp", name: "Africa Data Centres", w: 528, h: 300, lw: 103 },
   ] },
   { key: "public", label: "Development & education", logos: [
     { src: "/img/clients/worldbank.webp", name: "The World Bank", w: 900, h: 180, lw: 165 },
@@ -20,5 +26,6 @@ export const clientGroups = [
     { src: "/img/clients/elizade.webp", name: "Elizade", w: 900, h: 297, lw: 135 },
     { src: "/img/clients/ceva.webp", name: "CEVA Logistics", w: 900, h: 272, lw: 141 },
     { src: "/img/clients/heckerbella.webp", name: "Heckerbella", w: 198, h: 60, lw: 141 },
+    { src: "/img/clients/bat.webp", name: "BAT", w: 881, h: 300, lw: 133 },
   ] },
 ];
