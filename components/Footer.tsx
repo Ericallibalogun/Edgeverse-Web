@@ -3,7 +3,7 @@ import IntentLink from "./IntentLink";
 import Icon from "./Icon";
 import { SocialLinks } from "./Header";
 import { WaChatButton } from "./ui";
-import { site, svc, waChat } from "@/lib/site";
+import { maps, site, svc, waChat } from "@/lib/site";
 
 
 const footerServices = ["infrastructure", "consulting", "cybersecurity", "outsourcing", "training", "agentic-ai", "phlyp-pay"].map(svc);
@@ -45,7 +45,10 @@ export default function Footer() {
             <div>
               <h3>Contact</h3>
               <ul className="footer-contact">
-                <li><Icon name="pin" /><span>{site.address}</span></li>
+                <li><Icon name="pin" /><span>
+                  <a href={maps.pin} target="_blank" rel="noopener noreferrer">{site.address}<span className="sr-only"> (opens Google Maps in a new tab)</span></a>
+                  <a className="footer-directions" href={maps.directions} target="_blank" rel="noopener noreferrer">Get directions <Icon name="arrow-ur" /><span className="sr-only"> (opens Google Maps in a new tab)</span></a>
+                </span></li>
                 <li><Icon name="phone" /><a href={`tel:${site.phoneHref}`}>{site.phone}</a></li>
                 <li><Icon name="mail" /><a href={`mailto:${site.email}`}>{site.email}</a></li>
               </ul>

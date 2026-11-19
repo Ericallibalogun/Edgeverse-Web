@@ -12,6 +12,9 @@ export const site = {
   email: "info@edgevervebs.org",
   address: "EBSL Towers, 17C Saliu Aina Lawal Way, off Mobile Road, Lekki, Lagos, Nigeria",
   mapQuery: "17C Saliu Aina Lawal Way, Lekki, Lagos, Nigeria",
+  // Exact office pin as "lat,lng" (Google Maps: right-click the building, click the coordinates to copy).
+  // While empty, maps search the street address above.
+  mapCoords: "",
   whatsappNumber: "2348076938823",
   whatsappPrefill: "Hello EBSL, I have an enquiry about your services.",
   social: {
@@ -29,6 +32,14 @@ export const site = {
 };
 
 export const waChat = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(site.whatsappPrefill)}`;
+
+/** Google Maps links for the office: the pin, turn-by-turn directions, and the embeddable map. */
+const mapTarget = encodeURIComponent(site.mapCoords || site.mapQuery);
+export const maps = {
+  pin: `https://www.google.com/maps/search/?api=1&query=${mapTarget}`,
+  directions: `https://www.google.com/maps/dir/?api=1&destination=${mapTarget}`,
+  embed: `https://www.google.com/maps?q=${mapTarget}&z=17&output=embed`,
+};
 
 export type IconName = import("@/components/Icon").IconName;
 

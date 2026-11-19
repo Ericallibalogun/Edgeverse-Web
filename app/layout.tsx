@@ -5,7 +5,7 @@ import Effects from "@/components/Effects";
 import Motion from "@/components/Motion";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import { site } from "@/lib/site";
+import { maps, site } from "@/lib/site";
 import "./globals.css";
 
 // General Sans (Fontshare, ITF Free Font License: free for commercial use), self-hosted.
@@ -36,6 +36,7 @@ const orgLd = {
   "@context": "https://schema.org", "@type": "Organization", name: site.name, alternateName: site.short, url: site.url,
   logo: `${site.url}/img/logo-dark.webp`, email: site.email, telephone: site.phoneHref,
   address: { "@type": "PostalAddress", streetAddress: "17C Saliu Aina Lawal Way, off Mobile Road", addressLocality: "Lekki", addressRegion: "Lagos", addressCountry: "NG" },
+  hasMap: maps.pin,
   sameAs: Object.values(site.social),
 };
 
