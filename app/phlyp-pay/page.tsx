@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Icon, { Arrow, type IconName } from "@/components/Icon";
 import { EbslForm, Field } from "@/components/Form";
 import { PhlypDemo } from "@/components/ProductUI";
+import PhlypVideo from "@/components/PhlypVideo";
 import { d, PageHero, QrCard, SectionHead, Serif, Split } from "@/components/ui";
 
 export const metadata: Metadata = {
@@ -29,8 +30,16 @@ export default function PhlypPay() {
         crumbs={[{ label: "Services", href: "/services" }, { label: "Phlyp Pay" }]}
         actions={<>
           <a className="btn" href="#access">Request Access <Arrow /></a>
-          <a className="btn btn--outline-light" href="#how">How it works</a>
+          <a className="btn btn--outline-light" href="#watch">Watch it in action</a>
         </>} />
+
+      <section className="section section--dark phlyp-watch" id="watch" aria-labelledby="watch-h">
+        <div className="container">
+          <SectionHead id="watch-h" title={<>See Phlyp <Serif>in action.</Serif></>}
+            aside={<p className="lead reveal" style={{ maxWidth: "46ch" }}>One table, one bill, eight steps: from scanning the code to the counter hearing the payment. Under a minute.</p>} />
+          <div className="reveal"><PhlypVideo /></div>
+        </div>
+      </section>
 
       <section className="section" id="how" aria-labelledby="how-h">
         <div className="container">

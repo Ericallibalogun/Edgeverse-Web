@@ -901,3 +901,23 @@ body.no-scroll { overflow: hidden; }
 .clients-next { background: var(--tint) !important; }
 @media (max-width: 900px) { .clients-head { grid-template-columns: minmax(0, 1fr); } .clients-board { grid-template-columns: minmax(0, 1fr); } .clients-group--industry .clients-grid { --cols: 2; } .clients-next { grid-column: 1 / -1; min-height: 72px !important; } }
 @media (max-width: 640px) { .clients-grid, .clients-group--finance .clients-grid { --cols: 2; } .clients-group--telecoms li:last-child, .clients-group--public li:last-child { grid-column: 1 / -1; } }
+
+/* Phlyp explainer: video with a chapter list that follows playback. */
+.phlyp-video { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); gap: clamp(16px, 2vw, 28px); align-items: start; }
+.phlyp-video-frame { overflow: hidden; border-radius: var(--r); background: #0B0B14; box-shadow: 0 30px 80px rgba(0, 0, 0, .35); }
+.phlyp-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0B0B14; }
+.phlyp-chapters { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.phlyp-chapters button { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 12px; align-items: center; width: 100%; min-height: 48px; padding: 10px 14px; border: 0; border-radius: 10px; background: transparent; color: var(--sky); font: inherit; text-align: left; cursor: pointer; transition: background var(--t-fast), color var(--t-fast); }
+.phlyp-chapters button:active { background: rgba(255, 255, 255, .08); }
+.phlyp-chapters button:focus-visible { outline: 2px solid var(--blue-400); outline-offset: 2px; }
+.phlyp-chapters .n { font-size: .75rem; font-weight: 600; color: #7FE3B0; font-variant-numeric: tabular-nums; }
+.phlyp-chapters .t { font-weight: 600; color: #fff; }
+.phlyp-chapters .ts { font-size: .8125rem; font-variant-numeric: tabular-nums; opacity: .7; }
+.phlyp-chapters svg { width: 14px; height: 14px; opacity: 0; transition: opacity var(--t-fast); }
+.phlyp-chapters button.is-active { background: rgba(127, 227, 176, .12); }
+.phlyp-chapters button.is-active svg { opacity: 1; color: #7FE3B0; }
+.phlyp-video.is-tall { grid-template-columns: minmax(0, 1fr); }
+.phlyp-video.is-tall .phlyp-video-frame { width: min(100%, 420px); margin-inline: auto; }
+.phlyp-video.is-tall video { aspect-ratio: 9 / 16; max-height: 82svh; }
+@media (max-width: 1023px) { .phlyp-video { grid-template-columns: minmax(0, 1fr); } .phlyp-chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .phlyp-chapters { grid-template-columns: minmax(0, 1fr); } }
