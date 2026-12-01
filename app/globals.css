@@ -5,6 +5,7 @@
    ========================================================================== */
 
 :root {
+  --phlyp-purple: #7B2CBF;   /* Phlyp brand: used only on Phlyp product UI */
   /* Brand */
   --navy-950: #000F1F;
   --navy-900: #001A33;
@@ -368,12 +369,12 @@ body.no-scroll { overflow: hidden; }
 
 .ui-phone { width: 248px; padding: 10px; border-radius: 36px; background: var(--navy-950); box-shadow: 0 30px 60px -30px rgba(0,0,0,.7); }
 .ui-phone-screen { background: #fff; border-radius: 28px; padding: 22px 20px 20px; text-align: center; color: var(--ink); }
-.ui-phone-top { margin: 0 0 14px; font-weight: 700; font-size: .875rem; color: var(--blue-600); }
+.ui-phone-top { display: block; height: 24px; width: auto; margin: 0 auto 14px; }
 .ui-phone-merchant { margin: 0; color: var(--muted); font-size: .8125rem; }
 .ui-phone-amount { margin: 2px 0 14px; font-size: 1.75rem; font-weight: 700; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
 .ui-phone-qr { background: var(--tint); border-radius: 12px; padding: 14px; }
 .ui-phone-hint { margin: 10px 0 14px; color: var(--muted); font-size: .8125rem; }
-.ui-phone-btn { display: block; padding: 12px; border-radius: 999px; background: var(--blue-600); color: #fff; font-weight: 600; font-size: .9375rem; }
+.ui-phone-btn { display: block; padding: 12px; border-radius: 999px; background: var(--phlyp-purple); color: #fff; font-weight: 600; font-size: .9375rem; }
 
 /* ---------- Services list ---------- */
 .svc-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
@@ -498,14 +499,14 @@ body.no-scroll { overflow: hidden; }
 .phlyp-demo { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: center; padding: clamp(24px, 3vw, 40px); background: #fff; border-radius: var(--r); }
 .phlyp-controls label { display: block; font-weight: 600; color: var(--ink); margin-bottom: 10px; }
 .amount-field { display: flex; align-items: center; gap: 8px; padding: 0 16px; min-height: 60px; border-radius: var(--r); background: var(--tint); border: 1.5px solid var(--line); }
-.amount-field:focus-within { border-color: var(--blue-600); background: #fff; }
+.amount-field:focus-within { border-color: var(--phlyp-purple); background: #fff; }
 .amount-field span { font-size: 1.5rem; font-weight: 600; color: var(--muted); }
 .amount-field input { flex: 1; min-width: 0; width: 100%; border: 0; background: transparent; font-size: 1.75rem; font-weight: 600; letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
 .amount-field input:focus { outline: none; }
 .amount-presets { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 16px; }
 .amount-presets button { min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 0; background: var(--tint); font-weight: 600; font-size: .9375rem; transition: background var(--t-fast), color var(--t-fast); }
 .amount-presets button:hover { background: var(--tint-2); }
-.amount-presets button[aria-pressed="true"] { background: var(--navy-900); color: #fff; }
+.amount-presets button[aria-pressed="true"] { background: var(--phlyp-purple); color: #fff; }
 .amount-out { margin: 0; }
 @media (max-width: 640px) { .phlyp-demo { grid-template-columns: 1fr; justify-items: center; } .phlyp-controls { width: 100%; } }
 

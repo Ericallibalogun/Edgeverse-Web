@@ -57,7 +57,8 @@ export function PhlypPhone({ amount = 25000, merchant = "Lekki Grill House" }: {
   return (
     <div className="ui-phone" data-ui aria-hidden="true">
       <div className="ui-phone-screen">
-        <p className="ui-phone-top">Phlyp Pay</p>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="ui-phone-top" src="/img/phlyp/logo-on-light.svg" alt="Phlyp" width={86} height={24} />
         <p className="ui-phone-merchant">{merchant}</p>
         <p className="ui-phone-amount">{naira(amount)}</p>
         <div className="ui-phone-qr"><QrPattern seed={amount % 2147483646 || 7} /></div>

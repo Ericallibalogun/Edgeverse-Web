@@ -24,7 +24,7 @@ const steps = [
 export default function PhlypPay() {
   return (
     <>
-      <PageHero media={{ node: <PhlypDemo />, size: "auto", tag: { title: "Phlyp Pay", sub: "Try a sample checkout" }, tags: ["New"] }} title={<>Phlyp Pay: <Serif>fast, secure,</Serif> QR-powered payments.</>}
+      <PageHero media={{ node: <PhlypDemo />, size: "auto", tag: { title: "Phlyp Pay", sub: "Try a sample checkout", icon: "/img/phlyp/mark.svg" }, tags: ["New"] }} title={<>Phlyp Pay: <Serif>fast, secure,</Serif> QR-powered payments.</>}
         eyebrow={<><span className="badge-new">New</span>&nbsp; Phlyp Pay</>}
         lead="Accept payments instantly with a simple QR scan. No POS terminal needed."
         crumbs={[{ label: "Services", href: "/services" }, { label: "Phlyp Pay" }]}

@@ -29,7 +29,7 @@ export type HeroMedia = {
   /** Ambient video for the frame (plays once; poster shown first and for reduced motion). */
   video?: { src: string; poster: string };
   /** Notched tab in the frame's top-left corner, and small tags notched into the top-right. */
-  tag?: { title: string; sub?: string }; tags?: string[];
+  tag?: { title: string; sub?: string; icon?: string }; tags?: string[];
   size?: "tall" | "band" | "auto"; position?: string; priority?: boolean;
 };
 
@@ -44,7 +44,7 @@ export function HeroFrame({ media }: { media: HeroMedia }) {
       {overlay && <div className="hero-frame-ui--corner">{overlay}</div>}
       {tag && (
         <figcaption className="frame-tab frame-tab--tl">
-          <span className="frame-mark" aria-hidden="true"><Image src="/img/favicon.png" alt="" width={22} height={22} /></span>
+          <span className="frame-mark" aria-hidden="true"><Image src={tag.icon ?? "/img/favicon.png"} alt="" width={22} height={22} /></span>
           <span><b>{tag.title}</b>{tag.sub && <small>{tag.sub}</small>}</span>
         </figcaption>
       )}
@@ -192,7 +192,9 @@ export function QrPattern({ seed: s0 = 7 }: { seed?: number }) {
   return (
     <svg viewBox={`0 0 ${n} ${n}`} shapeRendering="crispEdges" role="img" aria-label="Sample Phlyp Pay QR code">
       <g fill="#001A33">{cells}</g>{finder(0, 0)}{finder(n - 7, 0)}{finder(0, n - 7)}
-      <rect x="10" y="10" width="5" height="5" fill="#0066CC" />
+      {/* Phlyp mark in the centre, on a white quiet zone */}
+      <rect x="9" y="9" width="7" height="7" fill="#fff" />
+      <image href="/img/phlyp/mark.svg" x="9.6" y="9.6" width="5.8" height="5.8" />
     </svg>
   );
 }
